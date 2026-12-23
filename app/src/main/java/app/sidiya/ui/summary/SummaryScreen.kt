@@ -75,8 +75,8 @@ import app.sidiya.ui.stage.depth
 import app.sidiya.ui.stage.moving
 import app.sidiya.ui.stage.rememberTouch
 import app.sidiya.ui.stage.untilMet
+import app.sidiya.ui.theme.Figures
 import app.sidiya.ui.theme.SidiyaColors
-import app.sidiya.ui.theme.spaced
 import app.sidiya.ui.three.glass
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.Instant
@@ -161,7 +161,7 @@ internal fun SummaryContent(
                         }
                         Row(verticalAlignment = Alignment.Bottom) {
                             Rolling(if (s.income) s.incomeMinor else s.spentMinor) {
-                                Text(format.money(it), fontSize = 42.sp, lineHeight = 50.sp, fontWeight = FontWeight.Normal, letterSpacing = spaced(-1.2), maxLines = 1)
+                                Text(format.money(it), fontFamily = Figures, fontSize = 42.sp, lineHeight = 50.sp, maxLines = 1)
                             }
                             Spacer(Modifier.width(8.dp))
                             Text(format.currency, fontSize = 17.sp, color = SidiyaColors.Muted, modifier = Modifier.padding(bottom = 8.dp))

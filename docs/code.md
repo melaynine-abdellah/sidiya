@@ -26,7 +26,24 @@ Kotlin وJetpack Compose، وHilt للربط، وRoom للقاعدة، وDataSto
 |---|---|
 | `./gradlew :app:installDebug` | نسخة تطوير باسم حزمة مستقل `app.sidiya.debug` |
 | `./gradlew :app:installPhone` | النسخة نفسها ببياناتها، لكن بسرعة النسخة النهائية |
-| `./gradlew :app:assembleRelease` | نسخة نهائية مصغّرة، وتوقيعها عليك |
+| `./gradlew :app:assembleRelease` | نسخة نهائية مصغّرة، موقّعة إن وُجد مفتاحك |
+
+### مفتاح التوقيع
+
+المفتاح خارج المستودع. يبحث البناء عن ملف `~/.sidiya-signing/signing.properties`، أو عن المسار المكتوب في المتغيّر `SIDIYA_SIGNING`، وفيه أربعة أسطر:
+
+```properties
+storeFile=/path/to/release.jks
+storePassword=…
+keyAlias=…
+keyPassword=…
+```
+
+إن لم يجده أخرج نسخة غير موقّعة. ومن يفقد مفتاحه لا يستطيع تحديث تطبيق ثبّته الناس، فاحفظ نسخة منه.
+
+### خط الأرقام البارزة
+
+المبالغ الكبيرة بخط Brunson، وحقوقه محفوظة، فليس في المستودع. ضع نسختك في `app/private/res/font/figures.ttf`. وبدونها يظهر مكانه Mulish Bold، ولا يتغيّر شيء آخر.
 
 قِس الأداء على `phone` لا على `debug`: نسخة التطوير أبطأ بكثير، وستخدعك.
 
@@ -50,10 +67,10 @@ adb shell "cmd notification post -S bigtext -t Bankily demo 'تم دفع 2500 MR
 
 - لا تضع إشعارًا حقيقيًا في الاختبارات ولا في مشكلة على GitHub. غيّر الأرقام والأسماء، وأبقِ الشكل.
 - النصوص في `values/strings.xml` بالعربية و`values-en/strings.xml` بالإنجليزية، والاثنان معًا دائمًا.
-- الخط Mulish في التطبيق، ومعه IBM Plex Sans Arabic في رسوم التوثيق، وكلاهما برخصة SIL Open Font.
+- الخط Mulish في التطبيق، ومعه IBM Plex Sans Arabic في الموقع ورسوم التوثيق، وكلاهما برخصة SIL Open Font، ونصّها في [`site/fonts`](../site/fonts).
 
 ---
 
-التالي: [المواصفات الأصلية](spec-v1.md) · [الصفحة الرئيسية](../README.md)
+التالي: [المواصفات الأصلية](spec-v1.md) · [الصفحة الرئيسية](../README.ar.md)
 
 </div>

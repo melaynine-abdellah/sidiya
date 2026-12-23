@@ -58,7 +58,7 @@ import app.sidiya.ui.components.TopBar
 import app.sidiya.ui.format.LocalFormat
 import app.sidiya.ui.stage.LocalShot
 import app.sidiya.ui.stage.Turning
-import app.sidiya.ui.theme.Mulish
+import app.sidiya.ui.theme.Figures
 import app.sidiya.ui.theme.SidiyaColors
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.LocalDate
@@ -142,7 +142,7 @@ internal fun AddTransactionContent(
                 Text(stringResource(R.string.amount), fontSize = 13.sp, color = SidiyaColors.Muted)
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
                     val big = TextStyle(
-                        fontFamily = Mulish, fontWeight = FontWeight.Normal, fontSize = 44.sp,
+                        fontFamily = Figures, fontSize = 44.sp,
                         color = if (income) SidiyaColors.Green else SidiyaColors.Text,
                     )
                     BasicTextField(

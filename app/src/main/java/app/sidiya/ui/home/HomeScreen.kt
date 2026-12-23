@@ -82,8 +82,8 @@ import app.sidiya.ui.stage.lastOf
 import app.sidiya.ui.stage.mark
 import app.sidiya.ui.stage.moving
 import app.sidiya.ui.stage.rememberTouch
+import app.sidiya.ui.theme.Figures
 import app.sidiya.ui.theme.SidiyaColors
-import app.sidiya.ui.theme.spaced
 import app.sidiya.ui.three.Key
 import app.sidiya.ui.three.PrepareWaves
 import app.sidiya.ui.three.Swell
@@ -340,7 +340,7 @@ private fun AccountCard(page: CardPage, month: YearMonth, tilt: Tilt, swell: Swe
                 // A long amount is set smaller, so that it stays whole and clear of the brightest wave.
                 val room = when (format.money(page.spentMinor).count(Char::isDigit)) { in 0..6 -> 44; in 7..8 -> 36; else -> 29 }
                 Rolling(page.spentMinor, start = 0, ready = { stage == null || stage.whole }) {
-                    Text(format.money(it), fontSize = room.sp, lineHeight = 50.sp, fontWeight = FontWeight.Normal, letterSpacing = spaced(-room / 32.0), maxLines = 1)
+                    Text(format.money(it), fontFamily = Figures, fontSize = room.sp, lineHeight = 50.sp, maxLines = 1)
                 }
                 Spacer(Modifier.width(8.dp))
                 Text(format.currency, fontSize = 17.sp, color = Color(0xFFD9D1CB), modifier = Modifier.padding(bottom = 8.dp))

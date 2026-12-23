@@ -1,9 +1,15 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt)
 }
+
+// The release key lives outside the repository. Without it, assembleRelease still works and gives an unsigned APK.
+val signing = file(System.getenv("SIDIYA_SIGNING") ?: "${System.getProperty("user.home")}/.sidiya-signing/signing.properties")
+    .takeIf { it.isFile }?.let { f -> Properties().apply { f.inputStream().use(::load) } }
 
 android {
     namespace = "app.sidiya"
@@ -18,7 +24,16 @@ android {
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "1.0.0"
+    }
+
+    signingConfigs {
+        if (signing != null) create("release") {
+            storeFile = file(signing.getProperty("storeFile"))
+            storePassword = signing.getProperty("storePassword")
+            keyAlias = signing.getProperty("keyAlias")
+            keyPassword = signing.getProperty("keyPassword")
+        }
     }
 
     buildTypes {
@@ -34,6 +49,7 @@ android {
         }
         release {
             buildConfigField("boolean", "TOOLS", "false")
+            signingConfig = signingConfigs.findByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
@@ -57,6 +73,8 @@ android {
     testOptions {
         unitTests.isIncludeAndroidResources = true
     }
+    // The font of the large amounts may not be passed on with the code. Put your own at private/res/font/figures.ttf.
+    sourceSets.getByName("main").res.directories.add(if (file("private/res/font/figures.ttf").isFile) "private/res" else "fallback/res")
     sourceSets.getByName("debug").assets.directories.add("schemas") // the only assets unit tests can see; not in release builds
 }
 

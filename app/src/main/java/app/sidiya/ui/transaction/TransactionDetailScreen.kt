@@ -50,6 +50,7 @@ import app.sidiya.ui.components.signed
 import app.sidiya.ui.format.LocalFormat
 import app.sidiya.ui.stage.Turning
 import app.sidiya.ui.stage.Unfold
+import app.sidiya.ui.theme.Figures
 import app.sidiya.ui.theme.SidiyaColors
 import app.sidiya.ui.three.Key
 import app.sidiya.ui.three.WaveCard
@@ -122,7 +123,7 @@ internal fun TransactionDetailContent(
                     Spacer(Modifier.height(6.dp))
                     Row(verticalAlignment = Alignment.Bottom) {
                         Text(
-                            format.signed(state.item), fontSize = 40.sp, lineHeight = 46.sp, fontWeight = FontWeight.Normal,
+                            format.signed(state.item), fontFamily = Figures, fontSize = 40.sp, lineHeight = 46.sp,
                             color = SidiyaColors.Text,
                         )
                         Spacer(Modifier.width(6.dp))

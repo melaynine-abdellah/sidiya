@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stands in for the font of the large amounts, Brunson, whose rights are reserved: it is not passed on with this code. -->
+<resources>
+    <item name="figures" type="font">@font/mulish_bold</item>
+</resources>

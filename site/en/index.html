@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sidiya: every payment, on record, in one tap</title>
+  <meta name="description" content="An Android app for personal spending in Mauritania. It reads the notification of your payment app and asks one question. Everything stays on your phone.">
+  <meta name="theme-color" content="#080706">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://melaynine-abdellah.github.io/sidiya/en/">
+  <link rel="alternate" hreflang="ar" href="https://melaynine-abdellah.github.io/sidiya/">
+  <link rel="alternate" hreflang="en" href="https://melaynine-abdellah.github.io/sidiya/en/">
+  <link rel="alternate" hreflang="x-default" href="https://melaynine-abdellah.github.io/sidiya/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sidiya: every payment, on record, in one tap">
+  <meta property="og:description" content="An Android app for personal spending in Mauritania. It reads the notification of your payment app and asks one question. Everything stays on your phone.">
+  <meta property="og:url" content="https://melaynine-abdellah.github.io/sidiya/en/">
+  <meta property="og:image" content="https://melaynine-abdellah.github.io/sidiya/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/mulish-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../main.js" defer></script>
+</head>
+<body>
+  <div class="first">
+    <header class="top wrap">
+      <a class="name" href="./"><img src="../logo.svg" alt="" width="38" height="38">Sidiya</a>
+      <a href="https://github.com/melaynine-abdellah/sidiya">Code</a>
+      <a href="../" lang="ar" hreflang="ar">العربية</a>
+    </header>
+    <main class="hero wrap">
+      <div class="say">
+        <h1>Every payment, on record, in one tap</h1>
+        <p>Sidiya reads the notification of your payment app as it arrives, then asks you one question. Try it here.</p>
+        <div class="get"><a class="button" href="https://github.com/melaynine-abdellah/sidiya/releases/latest/download/sidiya.apk">Download the app</a> <small>Free, 2.5 MB, for Android 8 or later</small></div>
+      </div>
+      <div class="stage">
+        <div class="waves" aria-hidden="true">
+          <img src="../waves/light.webp" alt="" width="1044" height="1037" style="--d:4">
+          <img src="../waves/f0.webp" alt="" width="1044" height="1037" style="--d:10">
+          <img src="../waves/f1.webp" alt="" width="1044" height="1037" style="--d:18">
+          <img src="../waves/f2.webp" alt="" width="1044" height="1037" style="--d:28">
+          <img src="../waves/f3.webp" alt="" width="1044" height="1037" style="--d:40">
+          <img src="../waves/f4.webp" alt="" width="1044" height="1037" style="--d:54">
+        </div>
+        <div class="month" aria-live="polite">
+          <p>Spent this month</p>
+          <div class="unit"><span class="num" id="total">20,720</span> <span>MRU</span></div>
+          <p id="waiting">3 payments to review</p>
+        </div>
+        <div class="ask"><h2>You paid 2,500 MRU to 22••••00. What was it for?</h2><noscript><p class="soft">The live question needs JavaScript. The rest of the page works without it.</p></noscript></div>
+      </div>
+    </main>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>In your hand</h2>
+      <ul class="scenes">
+        <li>
+          <video src="../media/ask-en.mp4" poster="../media/ask-en.webp" muted loop playsinline preload="none" width="412" height="892" aria-label="The question comes to you"></video>
+          <h3>The question comes to you</h3>
+          <p>A small sheet over the app you are in. Tap a category: the payment is saved and you are back where you were.</p>
+        </li>
+        <li>
+          <video src="../media/review-en.mp4" poster="../media/review-en.webp" muted loop playsinline preload="none" width="412" height="892" aria-label="What you missed waits"></video>
+          <h3>What you missed waits</h3>
+          <p>No answer? One reminder in the evening, and you sort them all together.</p>
+        </li>
+        <li>
+          <video src="../media/month-en.mp4" poster="../media/month-en.webp" muted loop playsinline preload="none" width="412" height="892" aria-label="You see where it went"></video>
+          <h3>You see where it went</h3>
+          <p>From the month to a category to the payment itself, and back with a swipe.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="read">
+    <div class="wrap">
+      <h2>It knows which number is the amount</h2>
+      <p class="soft" style="max-width:60ch;margin-top:16px">A payment notification holds an amount, a balance, a fee and a phone number. Sidiya tells them apart by plain rules, with no AI and no server.</p>
+      <ul class="texts">
+          <li><q dir="rtl" lang="ar">تم دفع <mark>2500</mark> MRU إلى 22000000. رصيدك الحالي <bdi>15 300</bdi> MRU</q> <span class="num">2,500</span></li>
+          <li><q dir="ltr" lang="fr">Vous avez payé <mark>2 500 MRU</mark> à 22000000. Frais : 25 MRU. Solde : 15 300 MRU</q> <span class="num">2,500</span></li>
+          <li><q dir="rtl" lang="ar">تم استلام <mark>٥٬٠٠٠</mark> أوقية من 44556677</q> <span class="num">+5,000</span></li>
+          <li><q dir="rtl" lang="ar">فشلت عملية الدفع بقيمة 3000 MRU</q> <span class="no">Not a payment, so not recorded</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="film">
+    <div class="wrap">
+      <h2>A tour in 21 seconds</h2>
+      <figure>
+        <video src="../media/film-en.mp4" poster="../media/film-en.webp" controls playsinline preload="none" width="1280" height="720"></video>
+        <figcaption>No sound. All names, numbers and amounts are invented.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="private">
+    <div class="wrap">
+      <div>
+        <h2>It cannot use the internet</h2>
+        <p class="lead">An app that reads notifications about your money should prove that it does not send them anywhere. So the internet permission is removed from Sidiya itself, and no library inside it can bring it back. This is the line:</p>
+        <code class="proof">&lt;uses-permission
+  android:name="android.permission.<b>INTERNET</b>"
+  <b>tools:node="remove"</b> /&gt;</code>
+        <p style="margin-top:14px"><a href="https://github.com/melaynine-abdellah/sidiya/blob/master/app/src/main/AndroidManifest.xml">Read the whole file</a></p>
+      </div>
+      <dl>
+          <div><dt>Only what you choose is read</dt><dd>Notifications from every other app are turned away at the door. Nothing of them is kept.</dd></div>
+          <div><dt>No cloud backup</dt><dd>Its data is left out of Google backup and of transfers to another phone.</dd></div>
+          <div><dt>A backup in your hands</dt><dd>One file, encrypted with your password, kept wherever you like.</dd></div>
+          <div><dt>What it does not do</dt><dd>It has no lock of its own. Your screen lock protects it.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="install" id="install">
+    <div class="wrap">
+      <h2>Start in two minutes</h2>
+      <ol class="steps">
+          <li><h3>Download and install</h3><p>Open the file on your phone. Android asks you to allow installs from your browser, because Sidiya is not on Google Play.</p></li>
+          <li><h3>Allow notification access</h3><p>If the switch is greyed out, open App info, then the ⋮ menu, and choose “Allow restricted settings”.</p></li>
+          <li><h3>Choose your payment apps</h3><p>Bankily, Masrvi, Sedad, BIM, Click, Moov Money, Mattel or any other.</p></li>
+          <li><h3>On a Xiaomi phone?</h3><p>Turn on Autostart for Sidiya. Without it, capture stops when you swipe the app away.</p></li>
+      </ol>
+      <div class="get"><a class="button" href="https://github.com/melaynine-abdellah/sidiya/releases/latest/download/sidiya.apk">Download the app</a> <small>Free, 2.5 MB, for Android 8 or later</small></div>
+      <p class="sum">SHA-256 of the file: <code dir="ltr">b8e13556bdc48ef82f24b82224d8568571918d1a9ca00b3276ad9e9f0bb49423</code></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <nav><a href="https://github.com/melaynine-abdellah/sidiya">Code on GitHub</a> <a href="https://github.com/melaynine-abdellah/sidiya#readme">Documentation</a> <a href="https://github.com/melaynine-abdellah/sidiya/releases">All releases</a></nav>
+      <p>The names of payment apps belong to their owners. Sidiya is not connected with them. The scenes on this page are the app itself over invented data.</p>
+    </div>
+  </footer>
+
+  <script type="application/json" id="words">{"spent": 20720, "from": "Notification from %", "other": "Other…", "known": "Suggested because you just chose it for the same number.", "waiting": ["", "1 payment to review", "2 payments to review", "3 payments to review"], "none": "Nothing to review", "done": "That is all it asks of you.", "after": "Three payments, three taps, and the total is right.", "again": "Try again", "all": ["Groceries", "Eating out", "Phone & data", "Transport & fuel", "Family", "Health"], "payments": [{"app": "Bankily", "raw": "Vous avez payé 2 500 MRU à 22000000. Solde : 15 300 MRU", "ask": "You paid 2,500 MRU to 22••••00. What was it for?", "amount": 2500, "who": "a", "likely": ["Groceries", "Phone & data"]}, {"app": "Masrvi", "raw": "Vous avez payé 350 MRU à BOUTIQUE ESSALAM", "ask": "You paid 350 MRU to BOUTIQUE ESSALAM. What was it for?", "amount": 350, "who": "b", "likely": ["Eating out", "Groceries"]}, {"app": "Bankily", "raw": "Vous avez payé 1 200 MRU à 22000000. Solde : 14 100 MRU", "ask": "You paid 1,200 MRU to 22••••00. What was it for?", "amount": 1200, "who": "a", "likely": ["Groceries", "Phone & data"]}]}</script>
+</body>
+</html>

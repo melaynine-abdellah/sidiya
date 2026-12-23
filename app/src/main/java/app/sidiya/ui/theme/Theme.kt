@@ -65,6 +65,9 @@ val Mulish = FontFamily(
     Font(R.font.mulish_extrabold, FontWeight.ExtraBold),
 )
 
+/** For the one amount a screen is about: Brunson, or Mulish where that is not at hand (see build.gradle.kts). It is heavy and has a single weight; Arabic digits come from the phone's own font. */
+val Figures = FontFamily(Font(R.font.figures))
+
 private val base = Typography()
 
 /**

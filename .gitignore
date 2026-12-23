@@ -10,3 +10,5 @@ build/
 *.aab
 *.jks
 *.keystore
+# Fonts that may not be passed on
+/app/private/

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سيديا: كل عملية دفع مسجّلة بلمسة واحدة</title>
+  <meta name="description" content="تطبيق أندرويد للمصروف الشخصي في موريتانيا. يقرأ إشعار تطبيق الدفع ويسألك سؤالًا واحدًا، وكل شيء يبقى في هاتفك.">
+  <meta name="theme-color" content="#080706">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://melaynine-abdellah.github.io/sidiya/">
+  <link rel="alternate" hreflang="ar" href="https://melaynine-abdellah.github.io/sidiya/">
+  <link rel="alternate" hreflang="en" href="https://melaynine-abdellah.github.io/sidiya/en/">
+  <link rel="alternate" hreflang="x-default" href="https://melaynine-abdellah.github.io/sidiya/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="سيديا: كل عملية دفع مسجّلة بلمسة واحدة">
+  <meta property="og:description" content="تطبيق أندرويد للمصروف الشخصي في موريتانيا. يقرأ إشعار تطبيق الدفع ويسألك سؤالًا واحدًا، وكل شيء يبقى في هاتفك.">
+  <meta property="og:url" content="https://melaynine-abdellah.github.io/sidiya/">
+  <meta property="og:image" content="https://melaynine-abdellah.github.io/sidiya/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/plex-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="first">
+    <header class="top wrap">
+      <a class="name" href="./"><img src="logo.svg" alt="" width="38" height="38">سيديا</a>
+      <a href="https://github.com/melaynine-abdellah/sidiya">الشيفرة</a>
+      <a href="en/" lang="en" hreflang="en">English</a>
+    </header>
+    <main class="hero wrap">
+      <div class="say">
+        <h1>كل عملية دفع مسجّلة بلمسة واحدة</h1>
+        <p>يقرأ سيديا إشعار تطبيق الدفع لحظة وصوله، ثم يسألك سؤالًا واحدًا. جرّبه هنا.</p>
+        <div class="get"><a class="button" href="https://github.com/melaynine-abdellah/sidiya/releases/latest/download/sidiya.apk">نزّل التطبيق</a> <small>مجاني، <bdi dir="ltr">2.5 MB</bdi>، لأندرويد 8 أو أحدث</small></div>
+      </div>
+      <div class="stage">
+        <div class="waves" aria-hidden="true">
+          <img src="waves/light.webp" alt="" width="1044" height="1037" style="--d:4">
+          <img src="waves/f0.webp" alt="" width="1044" height="1037" style="--d:10">
+          <img src="waves/f1.webp" alt="" width="1044" height="1037" style="--d:18">
+          <img src="waves/f2.webp" alt="" width="1044" height="1037" style="--d:28">
+          <img src="waves/f3.webp" alt="" width="1044" height="1037" style="--d:40">
+          <img src="waves/f4.webp" alt="" width="1044" height="1037" style="--d:54">
+        </div>
+        <div class="month" aria-live="polite">
+          <p>صرف هذا الشهر</p>
+          <div class="unit"><span class="num" id="total">20,720</span> <span>أوقية</span></div>
+          <p id="waiting">3 عمليات تنتظر التصنيف</p>
+        </div>
+        <div class="ask"><h2>دفعت <bdi dir="ltr">2,500</bdi> أوقية إلى <bdi dir="ltr">22••••00</bdi>. ما تصنيفها؟</h2><noscript><p class="soft">السؤال التفاعلي يحتاج إلى JavaScript. بقية الصفحة تعمل بدونه.</p></noscript></div>
+      </div>
+    </main>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>كيف يبدو في يدك</h2>
+      <ul class="scenes">
+        <li>
+          <video src="media/ask.mp4" poster="media/ask.webp" muted loop playsinline preload="none" width="412" height="892" aria-label="السؤال يأتي إليك"></video>
+          <h3>السؤال يأتي إليك</h3>
+          <p>نافذة صغيرة فوق التطبيق الذي أنت فيه. تلمس تصنيفًا فتُحفظ العملية وتعود إلى ما كنت تفعله.</p>
+        </li>
+        <li>
+          <video src="media/review.mp4" poster="media/review.webp" muted loop playsinline preload="none" width="412" height="892" aria-label="ما فاتك ينتظرك"></video>
+          <h3>ما فاتك ينتظرك</h3>
+          <p>لم تُجب؟ تذكير واحد في المساء، وتصنّف الكل معًا.</p>
+        </li>
+        <li>
+          <video src="media/month.mp4" poster="media/month.webp" muted loop playsinline preload="none" width="412" height="892" aria-label="ترى أين ذهب المال"></video>
+          <h3>ترى أين ذهب المال</h3>
+          <p>من مجموع الشهر إلى التصنيف إلى العملية نفسها، ثم العودة بسحبة.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="read">
+    <div class="wrap">
+      <h2>يعرف المبلغ من بين الأرقام</h2>
+      <p class="soft" style="max-width:60ch;margin-top:16px">في إشعار الدفع مبلغ ورصيد ورسوم ورقم هاتف. سيديا يميّز بينها بقواعد واضحة، بلا ذكاء اصطناعي ولا خادم.</p>
+      <ul class="texts">
+          <li><q dir="rtl" lang="ar">تم دفع <mark>2500</mark> MRU إلى 22000000. رصيدك الحالي <bdi>15 300</bdi> MRU</q> <span class="num">2,500</span></li>
+          <li><q dir="ltr" lang="fr">Vous avez payé <mark>2 500 MRU</mark> à 22000000. Frais : 25 MRU. Solde : 15 300 MRU</q> <span class="num">2,500</span></li>
+          <li><q dir="rtl" lang="ar">تم استلام <mark>٥٬٠٠٠</mark> أوقية من 44556677</q> <span class="num">+5,000</span></li>
+          <li><q dir="rtl" lang="ar">فشلت عملية الدفع بقيمة 3000 MRU</q> <span class="no">ليست عملية، فلا تُسجَّل</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="film">
+    <div class="wrap">
+      <h2>جولة في 39 ثانية</h2>
+      <figure>
+        <video src="media/film.mp4" poster="media/film.webp" controls playsinline preload="none" width="1280" height="720"></video>
+        <figcaption>بلا صوت. الأسماء والأرقام والمبالغ كلها مخترعة.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="private">
+    <div class="wrap">
+      <div>
+        <h2>لا إذن إنترنت له</h2>
+        <p class="lead">تطبيق يقرأ إشعارات مالك عليه أن يثبت أنه لا يرسلها. لذلك حُذف إذن الإنترنت من سيديا نفسه، ولا تستطيع أي مكتبة داخله إعادته. هذا هو السطر:</p>
+        <code class="proof">&lt;uses-permission
+  android:name="android.permission.<b>INTERNET</b>"
+  <b>tools:node="remove"</b> /&gt;</code>
+        <p style="margin-top:14px"><a href="https://github.com/melaynine-abdellah/sidiya/blob/master/app/src/main/AndroidManifest.xml">اقرأ الملف كاملًا</a></p>
+      </div>
+      <dl>
+          <div><dt>ما تختاره وحده يُقرأ</dt><dd>إشعارات بقية التطبيقات تُردّ عند الباب، ولا يُحفظ منها شيء.</dd></div>
+          <div><dt>لا نسخ سحابي</dt><dd>استُثنيت بياناته من نسخ غوغل الاحتياطي ومن النقل إلى هاتف آخر.</dd></div>
+          <div><dt>نسخة احتياطية بيدك</dt><dd>ملف واحد مشفّر بكلمة مرورك، تحفظه حيث تشاء.</dd></div>
+          <div><dt>وما لا يفعله</dt><dd>لا قفل خاصًا للتطبيق. يحميه قفل هاتفك.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="install" id="install">
+    <div class="wrap">
+      <h2>ابدأ في دقيقتين</h2>
+      <ol class="steps">
+          <li><h3>نزّل وثبّت</h3><p>افتح الملف على هاتفك. سيطلب أندرويد السماح بالتثبيت من المتصفح، لأن سيديا ليس على متجر بلاي.</p></li>
+          <li><h3>اسمح بقراءة الإشعارات</h3><p>إن كان المفتاح معطّلًا فافتح «معلومات التطبيق»، ثم القائمة ⋮، واختر «السماح بالإعدادات المحظورة».</p></li>
+          <li><h3>اختر تطبيقات الدفع</h3><p>بنكيلي، مصرفي، السداد، بيم، كليك، موف موني، ماتل، أو غيرها.</p></li>
+          <li><h3>هاتف شاومي؟</h3><p>شغّل «التشغيل التلقائي» لسيديا. بدونه يتوقف الالتقاط حين تغلق التطبيق.</p></li>
+      </ol>
+      <div class="get"><a class="button" href="https://github.com/melaynine-abdellah/sidiya/releases/latest/download/sidiya.apk">نزّل التطبيق</a> <small>مجاني، <bdi dir="ltr">2.5 MB</bdi>، لأندرويد 8 أو أحدث</small></div>
+      <p class="sum">بصمة الملف SHA-256: <code dir="ltr">b8e13556bdc48ef82f24b82224d8568571918d1a9ca00b3276ad9e9f0bb49423</code></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <nav><a href="https://github.com/melaynine-abdellah/sidiya">الشيفرة على GitHub</a> <a href="https://github.com/melaynine-abdellah/sidiya/blob/master/README.ar.md">التوثيق</a> <a href="https://github.com/melaynine-abdellah/sidiya/releases">كل الإصدارات</a></nav>
+      <p>أسماء تطبيقات الدفع لأصحابها، ولا صلة لسيديا بها. المشاهد في هذه الصفحة من التطبيق نفسه فوق بيانات مخترعة.</p>
+    </div>
+  </footer>
+
+  <script type="application/json" id="words">{"spent": 20720, "from": "إشعار من %", "other": "أخرى…", "known": "اقترحه لأنك اخترته للرقم نفسه قبل قليل.", "waiting": ["", "عملية واحدة تنتظر التصنيف", "عمليتان تنتظران التصنيف", "3 عمليات تنتظر التصنيف"], "none": "لا شيء ينتظر", "done": "هذا كل ما يُطلب منك.", "after": "ثلاث عمليات، ثلاث لمسات، والمجموع صحيح.", "again": "أعد التجربة", "all": ["بقالة وسوق", "أكل خارجي", "رصيد وإنترنت", "نقل ووقود", "العائلة", "صحة"], "payments": [{"app": "Bankily", "raw": "تم دفع <bdi dir=\"ltr\">2500 MRU</bdi> إلى 22000000. رصيدك الحالي <bdi dir=\"ltr\">15 300 MRU</bdi>", "ask": "دفعت <bdi dir=\"ltr\">2,500</bdi> أوقية إلى <bdi dir=\"ltr\">22••••00</bdi>. ما تصنيفها؟", "amount": 2500, "who": "a", "likely": ["بقالة وسوق", "رصيد وإنترنت"]}, {"app": "Masrvi", "raw": "تم دفع <bdi dir=\"ltr\">350 MRU</bdi> إلى متجر السلام", "ask": "دفعت <bdi dir=\"ltr\">350</bdi> أوقية إلى متجر السلام. ما تصنيفها؟", "amount": 350, "who": "b", "likely": ["أكل خارجي", "بقالة وسوق"]}, {"app": "Bankily", "raw": "تم دفع <bdi dir=\"ltr\">1200 MRU</bdi> إلى 22000000. رصيدك الحالي <bdi dir=\"ltr\">14 100 MRU</bdi>", "ask": "دفعت <bdi dir=\"ltr\">1,200</bdi> أوقية إلى <bdi dir=\"ltr\">22••••00</bdi>. ما تصنيفها؟", "amount": 1200, "who": "a", "likely": ["بقالة وسوق", "رصيد وإنترنت"]}]}</script>
+</body>
+</html>

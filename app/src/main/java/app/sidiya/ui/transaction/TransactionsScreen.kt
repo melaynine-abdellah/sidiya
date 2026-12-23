@@ -60,6 +60,7 @@ import app.sidiya.ui.stage.Unfold
 import app.sidiya.ui.stage.depth
 import app.sidiya.ui.stage.lastOf
 import app.sidiya.ui.stage.moving
+import app.sidiya.ui.theme.Figures
 import app.sidiya.ui.theme.SidiyaColors
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.Instant
@@ -189,11 +190,11 @@ internal fun TransactionsContent(
                     Row(Modifier.depth()) {
                         Column(Modifier.weight(1f)) {
                             Text(stringResource(R.string.spent), fontSize = 12.sp, color = SidiyaColors.Muted)
-                            Rolling(totals.spentMinor, ready = { list != null }) { Text(format.money(it), fontSize = 26.sp, lineHeight = 32.sp, fontWeight = FontWeight.Normal) }
+                            Rolling(totals.spentMinor, ready = { list != null }) { Text(format.money(it), fontFamily = Figures, fontSize = 26.sp, lineHeight = 32.sp) }
                         }
                         Column(Modifier.weight(1f)) {
                             Text(stringResource(R.string.income), fontSize = 12.sp, color = SidiyaColors.Muted)
-                            Rolling(totals.incomeMinor, ready = { list != null }) { Text(format.money(it), fontSize = 26.sp, lineHeight = 32.sp, fontWeight = FontWeight.Normal, color = SidiyaColors.Green) }
+                            Rolling(totals.incomeMinor, ready = { list != null }) { Text(format.money(it), fontFamily = Figures, fontSize = 26.sp, lineHeight = 32.sp, color = SidiyaColors.Green) }
                         }
                     }
                     val waiting = lastOf(totals.waiting.takeIf { it > 0 }) ?: 0
