@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic is the default language (spec §8). Numbers are passed in as text (%s) so the app decides which digits to use. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Sidiya</string>
+    <string name="capture_service_label">سيديا: التقاط العمليات</string>
+    <string name="tagline">محاسبك الشخصي</string>
+
+    <!-- General -->
+    <string name="currency">أوقية</string>
+    <string name="currency_old">أوقية قديمة</string>
+    <string name="amount_currency">%1$s %2$s</string>
+    <string name="day_time">%1$s · %2$s</string>
+    <string name="weekday_day">%1$s، %2$s</string>
+    <string name="just_now">الآن</string>
+    <string name="today">اليوم</string>
+    <string name="yesterday">أمس</string>
+    <string name="cash">نقدًا</string>
+    <string name="simulator">محاكاة</string>
+    <string name="unknown_account">غير معروف</string>
+    <string name="back">رجوع</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="ok">موافق</string>
+    <string name="done">تم</string>
+    <string name="delete">حذف</string>
+    <string name="open">فتح</string>
+    <string name="change">تغيير</string>
+    <string name="other_choice">أخرى…</string>
+
+    <!-- Notifications -->
+    <string name="channel_ask">سؤال عن كل عملية</string>
+    <string name="channel_ask_about">يظهر بعد كل عملية لتختار تصنيفها بلمسة.</string>
+    <string name="channel_review">المراجعة المسائية</string>
+    <string name="channel_review_about">تذكير واحد في المساء بما لم يُصنَّف.</string>
+    <string name="channel_health">تنبيهات الالتقاط</string>
+    <string name="channel_health_about">يظهر عندما يتوقف التقاط العمليات.</string>
+    <string name="ask_paid">دفعت %1$s · %2$s</string>
+    <string name="ask_received">استلمت %1$s · %2$s</string>
+    <string name="ask_payment">عملية بمبلغ %1$s · %2$s</string>
+    <string name="ask_no_amount">عملية جديدة · %1$s</string>
+    <string name="ask_to">إلى %1$s</string>
+    <string name="ask_from">من %1$s</string>
+    <string name="ask_question">ما تصنيفها؟</string>
+    <string name="ask_type_amount">افتحها واكتب المبلغ.</string>
+    <string name="ask_other">أخرى…</string>
+    <string name="ask_hidden">عملية جديدة تنتظر التصنيف</string>
+    <string name="review_body">اضغط لتختار تصنيف كل واحدة.</string>
+    <string name="health_stopped_title">توقف التقاط العمليات</string>
+    <string name="health_access_body">إذن قراءة الإشعارات مُطفأ. افتح سيديا لتشغيله.</string>
+    <string name="health_stopped_body">أوقف الهاتف سيديا. افتح التطبيق لإعادة تشغيل الالتقاط.</string>
+    <string name="health_stopped_since_body">لم تُسجَّل أي عملية منذ %1$s. افتح التطبيق لإعادة تشغيل الالتقاط.</string>
+    <string name="health_was_stopped_title">كان الالتقاط متوقفًا</string>
+    <string name="health_was_stopped_body">من %1$s إلى %2$s. عمليات هذه الفترة لم تُسجَّل.</string>
+
+    <!-- Welcome and setup -->
+    <string name="welcome_title_1">كل عملية دفع</string>
+    <string name="welcome_title_2">مسجّلة</string>
+    <string name="welcome_title_3">بلمسة واحدة</string>
+    <string name="welcome_body">يقرأ سيديا إشعارات بنكيلي ومصرفي والسداد وغيرها، ويحفظ كل شيء في هاتفك.</string>
+    <string name="welcome_start">ابدأ</string>
+    <string name="setup_title">إعداد سيديا</string>
+    <string name="setup_intro">يقرأ سيديا إشعارات تطبيقات الدفع التي تختارها فقط. لا شيء يغادر هاتفك: ليس للتطبيق إذن بالإنترنت.</string>
+    <string name="setup_step">الخطوة %1$s</string>
+    <string name="setup_access">اسمح بقراءة الإشعارات</string>
+    <string name="setup_access_body">ليرى سيديا إشعارات الدفع لحظة وصولها.</string>
+    <string name="setup_access_restricted">إن كان المفتاح معطّلًا: افتح «معلومات التطبيق» ثم القائمة ⋮ واختر «السماح بالإعدادات المحظورة».</string>
+    <string name="setup_app_info">معلومات التطبيق</string>
+    <string name="setup_open_settings">فتح الإعدادات</string>
+    <string name="setup_notify">اسمح لسيديا بإشعارك</string>
+    <string name="setup_notify_body">ليسألك عن تصنيف كل عملية فور حدوثها.</string>
+    <string name="setup_allow">السماح</string>
+    <string name="setup_apps">اختر تطبيقات الدفع</string>
+    <string name="setup_apps_body">بنكيلي، مصرفي، السداد، بيم، كليك، موف موني، ماتل…</string>
+    <string name="setup_choose">اختيار</string>
+    <string name="setup_battery">البطارية بلا قيود</string>
+    <string name="setup_battery_body">حتى لا يوقف الهاتف الالتقاط لتوفير الطاقة.</string>
+    <string name="setup_battery_xiaomi">صفحة شاومي</string>
+    <string name="setup_autostart">التشغيل التلقائي (شاومي)</string>
+    <string name="setup_autostart_body">بدونه يتوقف الالتقاط كلما أغلقت التطبيق من قائمة التطبيقات الأخيرة. ابحث عن Sidiya في القائمة وشغّل مفتاحه.</string>
+    <string name="setup_autostart_confirm">شغّلته</string>
+    <string name="setup_review">وقت المراجعة</string>
+    <string name="setup_review_body">تذكير واحد كل مساء عند %1$s بما لم يُصنَّف.</string>
+    <string name="setup_continue">متابعة</string>
+
+    <!-- Home -->
+    <string name="good_morning">صباح الخير</string>
+    <string name="good_afternoon">مساء الخير</string>
+    <string name="good_evening">مساء الخير</string>
+    <string name="home">الرئيسية</string>
+    <string name="month_spending">صرف %1$s</string>
+    <string name="spent_this_month">صرف هذا الشهر</string>
+    <string name="card_balance">الرصيد %1$s</string>
+    <string name="card_income">الدخل %1$s</string>
+    <string name="card_no_income">لا دخل مسجّل</string>
+    <string name="card_no_balance">الرصيد غير معروف</string>
+    <string name="card_to_review">%1$s للتصنيف</string>
+    <string name="last_activity">آخر العمليات</string>
+    <string name="last_activity_of">آخر العمليات · %1$s</string>
+    <string name="see_all">عرض الكل</string>
+    <string name="no_payments">لا عمليات بعد</string>
+    <string name="no_payments_body">ادفع بأحد تطبيقاتك وستظهر العملية هنا، أو أضفها من الأزرار أعلاه.</string>
+    <string name="health_ok">الالتقاط يعمل</string>
+    <string name="health_ok_last">الالتقاط يعمل · آخر عملية %1$s</string>
+    <string name="health_starting">جارٍ تشغيل الالتقاط…</string>
+    <string name="health_no_sources">لم تختر تطبيقات الدفع، فلا شيء يُلتقط.</string>
+    <string name="health_no_senders">تطبيق الرسائل مُختار دون مرسلين، فلا يُقرأ منه شيء.</string>
+    <string name="health_no_access">إذن قراءة الإشعارات مُطفأ، فلا شيء يُلتقط.</string>
+    <string name="health_failed">تعذّر تشغيل الالتقاط. أطفئ إذن قراءة الإشعارات ثم شغّله من جديد.</string>
+    <string name="health_gap">توقف الالتقاط من %1$s إلى %2$s. عمليات هذه الفترة لم تُسجَّل، ويمكنك إضافتها بنفسك.</string>
+    <string name="health_gap_swiped">توقف الالتقاط من %1$s إلى %2$s لأن التطبيق أُغلق من قائمة التطبيقات الأخيرة. عمليات هذه الفترة لم تُسجَّل.</string>
+    <string name="health_autostart">شغّل «التشغيل التلقائي» حتى لا يتوقف الالتقاط عند إغلاق التطبيق.</string>
+    <string name="fix">إصلاح</string>
+    <string name="got_it">فهمت</string>
+
+    <!-- Payments -->
+    <string name="payments_title">العمليات</string>
+    <string name="paid">دفع</string>
+    <string name="received">استلام</string>
+    <string name="payment">عملية</string>
+    <string name="to_review">للتصنيف</string>
+    <string name="not_payment">ليست عملية</string>
+    <string name="automatic">تلقائي</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_expenses">المصروفات</string>
+    <string name="filter_income">الدخل</string>
+    <string name="filter_ignored">المستبعدة</string>
+    <string name="all_accounts">كل الحسابات</string>
+    <string name="search_hint">ابحث باسم أو رقم أو مبلغ</string>
+    <string name="spent">الصرف</string>
+    <string name="income">الدخل</string>
+    <string name="unsorted_apart">%1$s، غير محسوبة هنا</string>
+    <string name="previous_month">الشهر السابق</string>
+    <string name="next_month">الشهر التالي</string>
+    <string name="nothing_here">لا شيء هنا</string>
+    <string name="nothing_here_body">لا عمليات في هذا الشهر بهذه التصفية.</string>
+    <string name="clear_filter">إزالة التصفية: %1$s</string>
+
+    <!-- One payment -->
+    <string name="what_for">ما تصنيفها؟</string>
+    <string name="payment_title">تفاصيل العملية</string>
+    <string name="fee_of">الرسوم %1$s</string>
+    <string name="balance_after">الرصيد بعدها %1$s</string>
+    <string name="pick_category">اختر التصنيف</string>
+    <string name="change_category">غيّر التصنيف</string>
+    <string name="amount">المبلغ</string>
+    <string name="amount_check">لم يتأكد سيديا من هذا المبلغ. تحقق منه.</string>
+    <string name="amount_missing">اكتب المبلغ أولًا، ثم اختر التصنيف.</string>
+    <string name="direction">الاتجاه</string>
+    <string name="direction_out">خرج مني</string>
+    <string name="direction_in">دخل إليّ</string>
+    <string name="note">ملاحظة</string>
+    <string name="note_hint">اختياري، مثل: لمن أو لماذا</string>
+    <string name="save_changes">حفظ التعديلات</string>
+    <string name="unsaved_title">لم تُحفظ التعديلات</string>
+    <string name="unsaved_body">هل تحفظها قبل الخروج؟</string>
+    <string name="discard">تجاهل</string>
+    <string name="is_payment">هذه عملية</string>
+    <string name="original_text">النص الأصلي</string>
+    <string name="hide_original">إخفاء النص</string>
+    <string name="delete_title">حذف العملية؟</string>
+    <string name="delete_body">ستُحذف نهائيًا ولا يمكن استرجاعها.</string>
+    <string name="history">سجل التصنيف</string>
+    <string name="by_you">أنت</string>
+    <string name="by_auto">تلقائي</string>
+    <string name="history_line">%1$s · %2$s · %3$s</string>
+    <string name="add_expense">إضافة مصروف</string>
+    <string name="add_income">إضافة دخل</string>
+    <string name="expense">مصروف</string>
+    <string name="account">الحساب</string>
+    <string name="category">التصنيف</string>
+    <string name="date">التاريخ</string>
+    <string name="pick_date">اختر تاريخًا…</string>
+
+    <!-- Review -->
+    <string name="review_title">المراجعة</string>
+    <string name="review_done">لا شيء ينتظر التصنيف</string>
+    <string name="review_done_body">كل العمليات مصنّفة.</string>
+    <string name="select">تحديد</string>
+    <string name="selected_n">المحدد: %1$s</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="classify_all">صنّف الكل كـ…</string>
+    <string name="no_amount">بلا مبلغ</string>
+
+    <!-- Summary -->
+    <string name="summary">الملخص</string>
+    <string name="net">الصافي</string>
+    <string name="by_category">حسب التصنيف</string>
+    <string name="top_parties">أكبر الأطراف</string>
+    <string name="not_counted">لا يُحسب في المجموع</string>
+    <string name="no_data_month">لا عمليات مصنّفة في هذا الشهر</string>
+    <string name="share_n">%1$s%% · %2$s</string>
+
+    <!-- Categories -->
+    <string name="categories">التصنيفات</string>
+    <string name="categories_hint">اسحب من المقبض لتغيير الترتيب.</string>
+    <string name="new_category">تصنيف جديد</string>
+    <string name="edit_category">تعديل التصنيف</string>
+    <string name="name">الاسم</string>
+    <string name="icon">الرمز</string>
+    <string name="counts_in_totals">يُحسب في المجموع</string>
+    <string name="counts_in_totals_body">أطفئه لما ليس صرفًا ولا دخلًا حقيقيًا، مثل الديون.</string>
+    <string name="archive">أرشفة</string>
+    <string name="unarchive">استعادة</string>
+    <string name="archived">المؤرشفة</string>
+    <string name="archive_body">يختفي من الاختيارات، وتبقى عملياته كما هي.</string>
+    <string name="kind_transfers">بين حساباتي</string>
+    <string name="move_up">نقل إلى أعلى</string>
+    <string name="move_down">نقل إلى أسفل</string>
+
+    <!-- Capture log -->
+    <string name="capture_log">سجل الالتقاط</string>
+    <string name="log_empty">لم يُلتقط شيء بعد</string>
+    <string name="log_empty_body">تظهر هنا إشعارات تطبيقات الدفع كما وصلت.</string>
+    <string name="log_payment">عملية</string>
+    <string name="log_other">ليست عملية</string>
+    <string name="log_duplicate">مكرر</string>
+    <string name="log_hidden">نص محجوب</string>
+    <string name="log_hidden_body">أخفى أندرويد نص هذا الإشعار لأنه ظنّ أن فيه رمزًا. أضف العملية بنفسك.</string>
+    <string name="no_text">(بلا نص)</string>
+    <string name="open_payment">فتح العملية</string>
+    <string name="reprocess">إعادة المعالجة</string>
+    <string name="simulate">محاكاة إشعار</string>
+    <string name="simulate_title">العنوان</string>
+    <string name="simulate_text">النص</string>
+    <string name="run">تشغيل</string>
+
+    <!-- Settings -->
+    <string name="settings">الإعدادات</string>
+    <string name="section_capture">الالتقاط</string>
+    <string name="section_questions">الأسئلة</string>
+    <string name="section_display">العرض</string>
+    <string name="section_data">البيانات</string>
+    <string name="sources">تطبيقات الدفع</string>
+    <string name="sources_body">يقرأ سيديا إشعارات التطبيقات التي تشغّلها هنا فقط. ما عداها يُهمل دون أن يُقرأ.</string>
+    <string name="sources_chosen">المختارة</string>
+    <string name="sources_likely">تبدو تطبيقات دفع</string>
+    <string name="sources_other">باقي التطبيقات</string>
+    <string name="sources_search">ابحث عن تطبيق</string>
+    <string name="sources_loading">جارٍ تحميل التطبيقات…</string>
+    <string name="sources_sms_none">لا يُقرأ منه شيء حتى تختار المرسلين.</string>
+    <string name="sources_none_found">لا تطبيق بهذا الاسم</string>
+    <string name="senders">مرسلو الرسائل</string>
+    <string name="senders_body">من تطبيق الرسائل يقرأ سيديا رسائل هؤلاء المرسلين فقط، مثل اسم البنك. لا تُحفظ أي رسالة أخرى.</string>
+    <string name="senders_add">اسم المرسل كما يظهر في الرسائل</string>
+    <string name="senders_seen">وصلت منهم رسائل مؤخرًا</string>
+    <string name="senders_none">لم تختر أي مرسل</string>
+    <string name="senders_no_app">شغّل تطبيق الرسائل أولًا من «تطبيقات الدفع».</string>
+    <string name="add">إضافة</string>
+    <string name="remove">إزالة</string>
+    <string name="setup_check">الإعداد والصلاحيات</string>
+    <string name="setup_check_body">قراءة الإشعارات والبطارية والتشغيل التلقائي</string>
+    <string name="capture_log_body">كل إشعار التُقط كما وصل</string>
+    <string name="ask_now">السؤال فور كل عملية</string>
+    <string name="ask_now_body">إشعار فيه تصنيفان مقترحان.</string>
+    <string name="quiet_hours">ساعات هادئة</string>
+    <string name="quiet_hours_body">من %1$s إلى %2$s، دون أسئلة</string>
+    <string name="from">من</string>
+    <string name="to">إلى</string>
+    <string name="evening_review">المراجعة المسائية</string>
+    <string name="evening_review_body">كل يوم عند %1$s</string>
+    <string name="auto_classify">التصنيف التلقائي</string>
+    <string name="auto_classify_body">إذا اخترت التصنيف نفسه للطرف نفسه 3 مرات متتالية.</string>
+    <string name="language">اللغة</string>
+    <string name="language_system">لغة الهاتف</string>
+    <string name="old_ouguiya">العرض بالأوقية القديمة</string>
+    <string name="old_ouguiya_body">تُضرب المبالغ في 10 عند العرض فقط.</string>
+    <string name="arabic_digits">الأرقام العربية الهندية</string>
+    <string name="separator">فاصل الآلاف</string>
+    <string name="categories_body">الأسماء والرموز والترتيب</string>
+    <string name="backup">النسخ الاحتياطي</string>
+    <string name="backup_row_body">حفظ نسخة مشفّرة أو استعادتها</string>
+    <string name="about">سيديا %1$s · لا يملك التطبيق إذن الإنترنت</string>
+
+    <!-- Backup -->
+    <string name="backup_save">حفظ نسخة</string>
+    <string name="backup_save_body">ملف واحد مشفّر بكلمة مرور. احفظه خارج الهاتف.</string>
+    <string name="backup_password">كلمة المرور</string>
+    <string name="backup_password_again">كلمة المرور مرة أخرى</string>
+    <string name="backup_password_short">8 أحرف على الأقل</string>
+    <string name="backup_password_differs">الكلمتان غير متطابقتين</string>
+    <string name="backup_password_warning">إذا نسيت كلمة المرور فلا يمكن فتح النسخة.</string>
+    <string name="backup_with_texts">مع نصوص الإشعارات الأصلية</string>
+    <string name="backup_restore">استعادة نسخة</string>
+    <string name="backup_restore_body">تُضاف محتويات النسخة إلى ما في الهاتف. لا يُحذف شيء.</string>
+    <string name="backup_choose_file">اختيار الملف</string>
+    <string name="backup_open">فتح النسخة</string>
+    <string name="backup_working">جارٍ العمل…</string>
+    <string name="backup_saved">حُفظت النسخة.</string>
+    <string name="backup_failed">تعذّر حفظ النسخة. لم يُكتب ملف صالح.</string>
+    <string name="backup_not_ours">هذا الملف ليس نسخة من سيديا.</string>
+    <string name="backup_wrong">كلمة المرور خاطئة أو الملف تالف.</string>
+    <string name="backup_too_new">هذه النسخة من إصدار أحدث. حدّث التطبيق أولًا.</string>
+    <string name="backup_preview">نسخة بتاريخ %1$s</string>
+    <string name="backup_preview_new">عمليات جديدة: %1$s</string>
+    <string name="backup_preview_updated">عمليات سيُضاف تصنيفها: %1$s</string>
+    <string name="backup_preview_known">موجودة في الهاتف: %1$s</string>
+    <string name="backup_preview_categories">تصنيفات جديدة: %1$s</string>
+    <string name="backup_restore_now">استعادة</string>
+    <string name="backup_restored">تمت الاستعادة.</string>
+    <string name="backup_nothing_new">كل ما في النسخة موجود في الهاتف.</string>
+
+    <!-- Redesign -->
+    <string name="daily_average">المعدل اليومي %1$s</string>
+    <string name="welcome_offline">بلا إنترنت</string>
+    <string name="welcome_automatic">التقاط تلقائي</string>
+    <string name="search_payments">البحث في العمليات</string>
+
+    <plurals name="minutes_ago">
+        <item quantity="zero">الآن</item>
+        <item quantity="one">قبل دقيقة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %1$s دقائق</item>
+        <item quantity="many">قبل %1$s دقيقة</item>
+        <item quantity="other">قبل %1$s دقيقة</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="zero">الآن</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %1$s ساعات</item>
+        <item quantity="many">قبل %1$s ساعة</item>
+        <item quantity="other">قبل %1$s ساعة</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="zero">اليوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %1$s أيام</item>
+        <item quantity="many">قبل %1$s يومًا</item>
+        <item quantity="other">قبل %1$s يوم</item>
+    </plurals>
+    <plurals name="review_waiting">
+        <item quantity="zero">لا عمليات تنتظر التصنيف</item>
+        <item quantity="one">عملية واحدة تنتظر التصنيف</item>
+        <item quantity="two">عمليتان تنتظران التصنيف</item>
+        <item quantity="few">%1$s عمليات تنتظر التصنيف</item>
+        <item quantity="many">%1$s عملية تنتظر التصنيف</item>
+        <item quantity="other">%1$s عملية تنتظر التصنيف</item>
+    </plurals>
+    <plurals name="payments">
+        <item quantity="zero">لا عمليات</item>
+        <item quantity="one">عملية واحدة</item>
+        <item quantity="two">عمليتان</item>
+        <item quantity="few">%1$s عمليات</item>
+        <item quantity="many">%1$s عملية</item>
+        <item quantity="other">%1$s عملية</item>
+    </plurals>
+    <plurals name="apps_chosen">
+        <item quantity="zero">لم تختر أي تطبيق</item>
+        <item quantity="one">اخترت تطبيقًا واحدًا</item>
+        <item quantity="two">اخترت تطبيقين</item>
+        <item quantity="few">اخترت %1$s تطبيقات</item>
+        <item quantity="many">اخترت %1$s تطبيقًا</item>
+        <item quantity="other">اخترت %1$s تطبيق</item>
+    </plurals>
+    <plurals name="senders_chosen">
+        <item quantity="zero">لا مرسلين</item>
+        <item quantity="one">مرسل واحد</item>
+        <item quantity="two">مرسلان</item>
+        <item quantity="few">%1$s مرسلين</item>
+        <item quantity="many">%1$s مرسلًا</item>
+        <item quantity="other">%1$s مرسل</item>
+    </plurals>
+    <plurals name="need_amount">
+        <item quantity="zero">لكل العمليات مبلغ</item>
+        <item quantity="one">عملية واحدة بلا مبلغ لم تُصنَّف. افتحها واكتب المبلغ.</item>
+        <item quantity="two">عمليتان بلا مبلغ لم تُصنَّفا. افتحهما واكتب المبلغ.</item>
+        <item quantity="few">%1$s عمليات بلا مبلغ لم تُصنَّف. افتحها واكتب المبلغ.</item>
+        <item quantity="many">%1$s عملية بلا مبلغ لم تُصنَّف. افتحها واكتب المبلغ.</item>
+        <item quantity="other">%1$s عملية بلا مبلغ لم تُصنَّف. افتحها واكتب المبلغ.</item>
+    </plurals>
+</resources>

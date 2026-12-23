@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="capture_service_label">Sidiya payment capture</string>
+    <string name="tagline">Your personal accountant</string>
+
+    <!-- General -->
+    <string name="currency">MRU</string>
+    <string name="currency_old">MRO</string>
+    <string name="amount_currency">%1$s %2$s</string>
+    <string name="day_time">%1$s · %2$s</string>
+    <string name="weekday_day">%1$s, %2$s</string>
+    <string name="just_now">just now</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="cash">Cash</string>
+    <string name="simulator">Simulator</string>
+    <string name="unknown_account">Unknown</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="done">Done</string>
+    <string name="delete">Delete</string>
+    <string name="open">Open</string>
+    <string name="change">Change</string>
+    <string name="other_choice">Other…</string>
+
+    <!-- Notifications -->
+    <string name="channel_ask">Ask about each payment</string>
+    <string name="channel_ask_about">Appears after each payment so you can sort it with one tap.</string>
+    <string name="channel_review">Evening review</string>
+    <string name="channel_review_about">One reminder in the evening about what is not sorted yet.</string>
+    <string name="channel_health">Capture alerts</string>
+    <string name="channel_health_about">Appears when payments are not being captured.</string>
+    <string name="ask_paid">Paid %1$s · %2$s</string>
+    <string name="ask_received">Received %1$s · %2$s</string>
+    <string name="ask_payment">Payment of %1$s · %2$s</string>
+    <string name="ask_no_amount">New payment · %1$s</string>
+    <string name="ask_to">To %1$s</string>
+    <string name="ask_from">From %1$s</string>
+    <string name="ask_question">What was it for?</string>
+    <string name="ask_type_amount">Open it and type the amount.</string>
+    <string name="ask_other">Other…</string>
+    <string name="ask_hidden">A new payment to review</string>
+    <string name="review_body">Tap to choose a category for each one.</string>
+    <string name="health_stopped_title">Payments are not being captured</string>
+    <string name="health_access_body">Notification access is off. Open Sidiya to turn it on.</string>
+    <string name="health_stopped_body">The phone stopped Sidiya. Open the app to start capturing again.</string>
+    <string name="health_stopped_since_body">Nothing has been recorded since %1$s. Open the app to start capturing again.</string>
+    <string name="health_was_stopped_title">Capture had stopped</string>
+    <string name="health_was_stopped_body">From %1$s to %2$s. Payments in that time were not recorded.</string>
+
+    <!-- Welcome and setup -->
+    <string name="welcome_title_1">Every payment</string>
+    <string name="welcome_title_2">logged,</string>
+    <string name="welcome_title_3">in one tap</string>
+    <string name="welcome_body">Sidiya reads notifications from Bankily, Masrvi, Sedad and more, and keeps everything on your phone.</string>
+    <string name="welcome_start">Get started</string>
+    <string name="setup_title">Set up Sidiya</string>
+    <string name="setup_intro">Sidiya only reads notifications from the payment apps you choose. Nothing leaves your phone: the app has no internet access.</string>
+    <string name="setup_step">Step %1$s</string>
+    <string name="setup_access">Allow notification access</string>
+    <string name="setup_access_body">Lets Sidiya see payment notifications as they arrive.</string>
+    <string name="setup_access_restricted">If the switch is greyed out: open App info, then the ⋮ menu, and choose “Allow restricted settings”.</string>
+    <string name="setup_app_info">App info</string>
+    <string name="setup_open_settings">Open settings</string>
+    <string name="setup_notify">Allow Sidiya to notify you</string>
+    <string name="setup_notify_body">So it can ask what each payment was for.</string>
+    <string name="setup_allow">Allow</string>
+    <string name="setup_apps">Choose your payment apps</string>
+    <string name="setup_apps_body">Bankily, Masrvi, Sedad, BIM, Click, Moov Money, Mattel…</string>
+    <string name="setup_choose">Choose</string>
+    <string name="setup_battery">Unrestricted battery</string>
+    <string name="setup_battery_body">So the phone does not stop capture to save power.</string>
+    <string name="setup_battery_xiaomi">Xiaomi page</string>
+    <string name="setup_autostart">Autostart (Xiaomi)</string>
+    <string name="setup_autostart_body">Without it, capture stops whenever you swipe the app away from recents. Find Sidiya in the list and turn its switch on.</string>
+    <string name="setup_autostart_confirm">I turned it on</string>
+    <string name="setup_review">Review time</string>
+    <string name="setup_review_body">One reminder every evening at %1$s about what is not sorted yet.</string>
+    <string name="setup_continue">Continue</string>
+
+    <!-- Home -->
+    <string name="good_morning">Good morning</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="home">Home</string>
+    <string name="month_spending">%1$s spending</string>
+    <string name="spent_this_month">Spent this month</string>
+    <string name="card_balance">Balance %1$s</string>
+    <string name="card_income">Income %1$s</string>
+    <string name="card_no_income">No income yet</string>
+    <string name="card_no_balance">Balance unknown</string>
+    <string name="card_to_review">%1$s to review</string>
+    <string name="last_activity">Last activity</string>
+    <string name="last_activity_of">Last activity · %1$s</string>
+    <string name="see_all">See all</string>
+    <string name="no_payments">No payments yet</string>
+    <string name="no_payments_body">Pay with one of your apps and it shows up here, or add one with the buttons above.</string>
+    <string name="health_ok">Capture is running</string>
+    <string name="health_ok_last">Capturing · last payment %1$s</string>
+    <string name="health_starting">Starting capture…</string>
+    <string name="health_no_sources">No payment apps chosen, so nothing is captured.</string>
+    <string name="health_no_senders">Your messaging app is chosen without any sender, so nothing is read from it.</string>
+    <string name="health_no_access">Notification access is off, so nothing is captured.</string>
+    <string name="health_failed">Capture could not start. Turn notification access off, then on again.</string>
+    <string name="health_gap">Capture was off from %1$s to %2$s. Payments in that time were not recorded. You can add them by hand.</string>
+    <string name="health_gap_swiped">Capture was off from %1$s to %2$s because the app was swiped away from recents. Payments in that time were not recorded.</string>
+    <string name="health_autostart">Turn on Autostart so capture survives when the app is closed.</string>
+    <string name="fix">Fix</string>
+    <string name="got_it">Got it</string>
+
+    <!-- Payments -->
+    <string name="payments_title">Payments</string>
+    <string name="paid">Paid</string>
+    <string name="received">Received</string>
+    <string name="payment">Payment</string>
+    <string name="to_review">To review</string>
+    <string name="not_payment">Not a payment</string>
+    <string name="automatic">Automatic</string>
+    <string name="filter_all">All</string>
+    <string name="filter_expenses">Expenses</string>
+    <string name="filter_income">Income</string>
+    <string name="filter_ignored">Ignored</string>
+    <string name="all_accounts">All accounts</string>
+    <string name="search_hint">Search a name, number or amount</string>
+    <string name="spent">Spent</string>
+    <string name="income">Income</string>
+    <string name="unsorted_apart">%1$s, not counted here</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="nothing_here">Nothing here</string>
+    <string name="nothing_here_body">No payments match this month and these filters.</string>
+    <string name="clear_filter">Remove filter: %1$s</string>
+
+    <!-- One payment -->
+    <string name="what_for">What was it for?</string>
+    <string name="payment_title">Payment details</string>
+    <string name="fee_of">Fee %1$s</string>
+    <string name="balance_after">Balance after %1$s</string>
+    <string name="pick_category">Pick a category</string>
+    <string name="change_category">Change category</string>
+    <string name="amount">Amount</string>
+    <string name="amount_check">Sidiya was not sure about this amount. Check it.</string>
+    <string name="amount_missing">Type the amount first, then pick a category.</string>
+    <string name="direction">Direction</string>
+    <string name="direction_out">Money out</string>
+    <string name="direction_in">Money in</string>
+    <string name="note">Note</string>
+    <string name="note_hint">Optional, e.g. who or what for</string>
+    <string name="save_changes">Save changes</string>
+    <string name="unsaved_title">Unsaved changes</string>
+    <string name="unsaved_body">Save them before leaving?</string>
+    <string name="discard">Discard</string>
+    <string name="is_payment">This is a payment</string>
+    <string name="original_text">Original text</string>
+    <string name="hide_original">Hide text</string>
+    <string name="delete_title">Delete this payment?</string>
+    <string name="delete_body">It will be gone for good.</string>
+    <string name="history">Category history</string>
+    <string name="by_you">you</string>
+    <string name="by_auto">automatic</string>
+    <string name="history_line">%1$s · %2$s · %3$s</string>
+    <string name="add_expense">Add expense</string>
+    <string name="add_income">Add income</string>
+    <string name="expense">Expense</string>
+    <string name="account">Account</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="pick_date">Pick a date…</string>
+
+    <!-- Review -->
+    <string name="review_title">Review</string>
+    <string name="review_done">Nothing to review</string>
+    <string name="review_done_body">Every payment has a category.</string>
+    <string name="select">Select</string>
+    <string name="selected_n">Selected: %1$s</string>
+    <string name="select_all">Select all</string>
+    <string name="classify_all">Sort all as…</string>
+    <string name="no_amount">No amount</string>
+
+    <!-- Summary -->
+    <string name="summary">Summary</string>
+    <string name="net">Net</string>
+    <string name="by_category">By category</string>
+    <string name="top_parties">Top recipients</string>
+    <string name="not_counted">Not counted in totals</string>
+    <string name="no_data_month">No sorted payments this month</string>
+    <string name="share_n">%1$s%% · %2$s</string>
+
+    <!-- Categories -->
+    <string name="categories">Categories</string>
+    <string name="categories_hint">Drag the handle to change the order.</string>
+    <string name="new_category">New category</string>
+    <string name="edit_category">Edit category</string>
+    <string name="name">Name</string>
+    <string name="icon">Icon</string>
+    <string name="counts_in_totals">Counts in totals</string>
+    <string name="counts_in_totals_body">Turn it off for money that is not really spent or earned, such as loans.</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Bring back</string>
+    <string name="archived">Archived</string>
+    <string name="archive_body">It leaves the choices and keeps its payments.</string>
+    <string name="kind_transfers">Between my accounts</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+
+    <!-- Capture log -->
+    <string name="capture_log">Capture log</string>
+    <string name="log_empty">Nothing captured yet</string>
+    <string name="log_empty_body">Notifications from your payment apps appear here as they arrived.</string>
+    <string name="log_payment">Payment</string>
+    <string name="log_other">Not a payment</string>
+    <string name="log_duplicate">Repeat</string>
+    <string name="log_hidden">Hidden text</string>
+    <string name="log_hidden_body">Android hid the text of this notification because it thought it held a code. Add the payment by hand.</string>
+    <string name="no_text">(no text)</string>
+    <string name="open_payment">Open payment</string>
+    <string name="reprocess">Read again</string>
+    <string name="simulate">Simulate a notification</string>
+    <string name="simulate_title">Title</string>
+    <string name="simulate_text">Text</string>
+    <string name="run">Run</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="section_capture">Capture</string>
+    <string name="section_questions">Questions</string>
+    <string name="section_display">Display</string>
+    <string name="section_data">Data</string>
+    <string name="sources">Payment apps</string>
+    <string name="sources_body">Sidiya reads notifications only from the apps you turn on here. Everything else is ignored unread.</string>
+    <string name="sources_chosen">Chosen</string>
+    <string name="sources_likely">Look like payment apps</string>
+    <string name="sources_other">Other apps</string>
+    <string name="sources_search">Search apps</string>
+    <string name="sources_loading">Loading apps…</string>
+    <string name="sources_sms_none">Nothing is read from it until you choose senders.</string>
+    <string name="sources_none_found">No app with that name</string>
+    <string name="senders">SMS senders</string>
+    <string name="senders_body">From your messaging app, Sidiya reads only these senders, such as your bank. No other message is saved.</string>
+    <string name="senders_add">Sender name as shown in your messages</string>
+    <string name="senders_seen">Sent you messages recently</string>
+    <string name="senders_none">No senders chosen</string>
+    <string name="senders_no_app">First turn on your messaging app under Payment apps.</string>
+    <string name="add">Add</string>
+    <string name="remove">Remove</string>
+    <string name="setup_check">Setup and permissions</string>
+    <string name="setup_check_body">Notification access, battery and autostart</string>
+    <string name="capture_log_body">Every captured notification, as it arrived</string>
+    <string name="ask_now">Ask after each payment</string>
+    <string name="ask_now_body">A notification with two suggested categories.</string>
+    <string name="quiet_hours">Quiet hours</string>
+    <string name="quiet_hours_body">From %1$s to %2$s, no questions</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="evening_review">Evening review</string>
+    <string name="evening_review_body">Every day at %1$s</string>
+    <string name="auto_classify">Automatic sorting</string>
+    <string name="auto_classify_body">After you choose the same category for the same person 3 times in a row.</string>
+    <string name="language">Language</string>
+    <string name="language_system">Phone language</string>
+    <string name="old_ouguiya">Show old ouguiya</string>
+    <string name="old_ouguiya_body">Amounts are multiplied by 10 on screen only.</string>
+    <string name="arabic_digits">Arabic-Indic digits</string>
+    <string name="separator">Thousands separator</string>
+    <string name="categories_body">Names, icons and order</string>
+    <string name="backup">Backup</string>
+    <string name="backup_row_body">Save or restore an encrypted copy</string>
+    <string name="about">Sidiya %1$s · the app has no internet access</string>
+
+    <!-- Backup -->
+    <string name="backup_save">Save a copy</string>
+    <string name="backup_save_body">One file, encrypted with a password. Keep it somewhere outside this phone.</string>
+    <string name="backup_password">Password</string>
+    <string name="backup_password_again">Password again</string>
+    <string name="backup_password_short">At least 8 characters</string>
+    <string name="backup_password_differs">The two do not match</string>
+    <string name="backup_password_warning">If you forget the password, the copy cannot be opened.</string>
+    <string name="backup_with_texts">Include the original notification texts</string>
+    <string name="backup_restore">Restore a copy</string>
+    <string name="backup_restore_body">What is in the copy is added to this phone. Nothing is deleted.</string>
+    <string name="backup_choose_file">Choose the file</string>
+    <string name="backup_open">Open the copy</string>
+    <string name="backup_working">Working…</string>
+    <string name="backup_saved">The copy was saved.</string>
+    <string name="backup_failed">The copy could not be saved. No usable file was written.</string>
+    <string name="backup_not_ours">This file is not a Sidiya copy.</string>
+    <string name="backup_wrong">Wrong password, or the file is damaged.</string>
+    <string name="backup_too_new">This copy comes from a newer version. Update the app first.</string>
+    <string name="backup_preview">Copy from %1$s</string>
+    <string name="backup_preview_new">New payments: %1$s</string>
+    <string name="backup_preview_updated">Payments that get their category: %1$s</string>
+    <string name="backup_preview_known">Already on this phone: %1$s</string>
+    <string name="backup_preview_categories">New categories: %1$s</string>
+    <string name="backup_restore_now">Restore</string>
+    <string name="backup_restored">Restored.</string>
+    <string name="backup_nothing_new">Everything in this copy is already on this phone.</string>
+
+    <!-- Redesign -->
+    <string name="daily_average">Daily average %1$s</string>
+    <string name="welcome_offline">No internet access</string>
+    <string name="welcome_automatic">Automatic capture</string>
+    <string name="search_payments">Search payments</string>
+
+    <plurals name="minutes_ago">
+        <item quantity="one">%1$s min ago</item>
+        <item quantity="other">%1$s min ago</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">%1$s hour ago</item>
+        <item quantity="other">%1$s hours ago</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%1$s day ago</item>
+        <item quantity="other">%1$s days ago</item>
+    </plurals>
+    <plurals name="review_waiting">
+        <item quantity="one">%1$s payment to review</item>
+        <item quantity="other">%1$s payments to review</item>
+    </plurals>
+    <plurals name="payments">
+        <item quantity="one">%1$s payment</item>
+        <item quantity="other">%1$s payments</item>
+    </plurals>
+    <plurals name="apps_chosen">
+        <item quantity="one">%1$s app chosen</item>
+        <item quantity="other">%1$s apps chosen</item>
+    </plurals>
+    <plurals name="senders_chosen">
+        <item quantity="one">%1$s sender</item>
+        <item quantity="other">%1$s senders</item>
+    </plurals>
+    <plurals name="need_amount">
+        <item quantity="one">%1$s payment has no amount and was left out. Open it and type the amount.</item>
+        <item quantity="other">%1$s payments have no amount and were left out. Open them and type the amount.</item>
+    </plurals>
+</resources>

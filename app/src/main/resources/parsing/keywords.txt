@@ -1,0 +1,528 @@
+# Spec §6: keyword lists live here, not in code. Each entry is normalized on load
+# (Arabic letters unified, accents removed, lower case), so write them naturally.
+#
+# How entries match:
+#   Latin words match whole, with an optional e / s / es ending: "payé" finds "payée", not "payez".
+#   Arabic words match anywhere, because و ب ف ال are glued on. A leading = makes them match whole.
+#   A ... B  means A, then B later in the same sentence.
+
+# ---------------------------------------------------------------- direction (§6.3)
+# When a phrase of one list contains a phrase of the other, the longer one wins:
+# "vous a envoyé" (received) beats "envoyé" (sent).
+[out]
+تم دفع
+تم الدفع
+دفعت
+قمت بدفع
+قمت بتحويل
+قمت بإرسال
+أرسلت
+تم إرسال
+حولت
+تحويل ... إلى
+تحويل ... لصالح
+سحبت
+تم سحب
+تم السحب
+سحب نقدي
+اشتريت
+شراء
+تم خصم
+تم الخصم
+خصم ... من حسابك
+خصم ... من رصيدك
+تم سداد
+تم تسديد
+تم شحن
+تم تعبئة
+تمت تعبئة
+vous avez payé
+vous avez envoyé
+vous avez transféré
+vous avez retiré
+vous avez acheté
+vous avez viré
+transfert ... vers
+virement ... vers
+envoi ... vers
+débité
+a été reçu par
+retrait
+achat
+you have paid
+you paid
+you have sent
+you sent
+you have transferred
+you transferred
+you have withdrawn
+you withdrew
+sent ... to
+transferred ... to
+transfer ... to
+debited
+withdrawal
+withdrawn
+purchase
+
+[in]
+استلمت
+استلام
+تلقيت
+استقبلت
+تم استقبال
+وصلك
+وصلتك
+وصلكم
+إيداع
+تمت إضافة
+تم إضافة
+أرسل لك
+أرسل إليك
+أرسلت لك
+أرسلت إليك
+حول لك
+حول إليك
+حولت لك
+حولت إليك
+تحويل ... إليك
+تحويل ... إلى حسابك
+تحويل ... إلى حسابكم
+تحويل ... إلى محفظتك
+تحويل ... إلى رصيدك
+تحويل ... من طرف
+تحويل وارد
+استرجاع
+استرداد
+reçu
+vous a envoyé
+vous a transféré
+vous a payé
+vous a viré
+crédité
+dépôt
+remboursement
+remboursé
+transfert ... vers votre compte
+virement ... vers votre compte
+virement ... sur votre compte
+transfert ... de la part de
+virement ... de la part de
+paiement ... de la part de
+received
+credited
+deposit
+deposited
+refund
+refunded
+sent you
+paid you
+sent ... to you
+sent ... to your
+transferred ... to you
+transferred ... to your
+transfer ... to your
+
+# Nouns that name a payment without saying it happened. They only count when no phrase above is there.
+[out_weak]
+دفع
+تحويل
+إرسال
+سحب
+فاتورة
+شحن
+تعبئة
+paiement
+payé
+envoyé
+envoi
+transfert
+transféré
+virement
+recharge
+facture
+débit
+payment
+paid
+sent
+transfer
+transferred
+debit
+bill
+top up
+top-up
+topup
+
+[in_weak]
+من طرف
+de la part de
+crédit
+credit
+
+# ---------------------------------------------------------------- is it a payment at all?
+# Failed, cancelled, waiting, only asked for, or only information: never a payment.
+[not_done]
+فشل
+مرفوض
+تم رفض
+إلغاء
+ملغاة
+ملغية
+لم تتم
+لم يتم
+تعذر
+غير كاف
+طلب دفع
+طلب تحويل
+طلب أموال
+قيد الانتظار
+قيد المعالجة
+مستحق
+échec
+échoué
+refusé
+annulé
+rejeté
+insuffisant
+n'a pas abouti
+n'a pas pu
+en attente
+demande de paiement
+demande d'argent
+demande de transfert
+à payer
+impayé
+échéance
+rappel
+expire
+expirera
+taux de change
+taux du jour
+سعر الصرف
+exchange rate
+failed
+declined
+rejected
+cancelled
+canceled
+unsuccessful
+insufficient
+pending
+payment request
+requested
+overdue
+
+# "To cancel, call…" under a payment that did go through.
+[not_done_except]
+لإلغاء
+للإلغاء
+
+# Codes and passwords. Ignored too, unless the text clearly says a payment was completed.
+[otp]
+رمز التحقق
+رمز التأكيد
+رمز الأمان
+رمز الدخول
+رمز التفعيل
+الرمز السري
+كود التحقق
+كلمة المرور
+كلمة السر
+code
+mot de passe
+otp
+password
+one-time
+
+[otp_except]
+code marchand
+code agent
+code client
+code commerçant
+code point de vente
+code pdv
+code agence
+code banque
+code facture
+code transaction
+code de transaction
+code opération
+code de l'opération
+merchant code
+agent code
+كود التاجر
+رمز التاجر
+رمز العملية
+
+# Words that say it happened.
+[done]
+=تم
+=تمت
+لقد
+قمت
+استلمت
+دفعت
+أرسلت
+حولت
+سحبت
+اشتريت
+وصلك
+وصلتك
+تلقيت
+بنجاح
+ناجحة
+نجحت
+vous avez
+vous a
+a été
+effectué
+réussi
+succès
+confirmé
+validé
+terminé
+you have
+you sent
+you paid
+has been
+have been
+was
+were
+successful
+successfully
+completed
+confirmed
+received
+
+# Advertising. An ad that mentions a price is not a payment.
+[ads]
+=عرض
+=العرض
+عروض
+اربح
+جائزة
+جوائز
+مسابقة
+تخفيض
+مجانا
+مجاني
+هدايا
+اكتشف
+استفد
+استفيدوا
+احصل على
+احصلوا على
+ابتداء من
+بمناسبة
+promo
+promotion
+offre
+profitez
+profiter
+bonus
+cadeau
+gagnez
+gagner
+tirage
+concours
+abonnez
+réduction
+remise
+gratuit
+découvrez
+téléchargez
+inscrivez
+parrainez
+parrainage
+cashback
+à partir de
+offer
+win
+prize
+discount
+free
+subscribe
+download
+discover
+invite
+enjoy
+
+# ---------------------------------------------------------------- amount (§6.2)
+# Words right before a number that say it is the amount.
+[amount_label]
+مبلغ
+قيمة
+وقدره
+قدره
+montant
+somme
+amount
+sum
+
+# Weaker: also comes before balances and fees.
+[amount_before]
+de
+of
+ب
+
+# Words before a number that mark it as the balance: never the amount.
+[balance]
+رصيد
+المتبقي
+المتوفر
+المتاح
+solde
+disponible
+restant
+balance
+available
+remaining
+
+# Phone credit, not the account balance.
+[balance_except]
+شراء رصيد
+شحن رصيد
+شحن الرصيد
+تعبئة رصيد
+تعبئة الرصيد
+تحويل رصيد
+رصيد هاتف
+رصيد الهاتف
+رصيد اتصال
+رصيد إنترنت
+
+# "Votre solde a été débité de 500": the number after these is the payment.
+[balance_change]
+débité
+crédité
+خصم
+debited
+credited
+
+[fee]
+رسوم
+عمولة
+frais
+commission
+fee
+fees
+charge
+
+[fee_except]
+sans frais
+frais inclus
+frais compris
+بدون رسوم
+دون رسوم
+بدون عمولة
+no fee
+no fees
+
+# Words right before a number that mark it as a number of something else, when no currency follows.
+[reference]
+ref
+référence
+reference
+n°
+nº
+no
+num
+numéro
+number
+id
+trx
+txn
+transaction
+code
+agent
+marchand
+compte
+account
+tel
+tél
+téléphone
+phone
+appelez
+appelez le
+composez
+composez le
+contactez
+contactez le
+call
+رقم
+مرجع
+المرجع
+معرف
+كود
+رمز
+وكيل
+الوكيل
+حساب
+هاتف
+الهاتف
+اتصل ب
+اتصل على
+الاتصال على
+
+# A number followed by one of these is not money.
+[unit]
+go
+mo
+ko
+gb
+mb
+kb
+g
+min
+mn
+minute
+sms
+jour
+h
+heure
+mois
+day
+hour
+month
+point
+pts
+fois
+message
+جيغا
+جيجا
+ميغا
+ميجا
+دقيقة
+دقائق
+رسالة
+رسائل
+يوم
+أيام
+ساعة
+ساعات
+شهر
+أشهر
+نقطة
+نقاط
+مرات
+
+[currency]
+mru
+um
+u.m
+ouguiya
+ouguiyas
+أوقية
+أوقيات
+أواقي
+mro
+
+# Old ouguiya: the amount is divided by 10 when saved (§4.2).
+[old_currency]
+mro
+
+[old_word]
+قديمة
+ancien
+ancienne
+old

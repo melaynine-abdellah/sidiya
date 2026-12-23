@@ -1,0 +1,109 @@
+# package	title	text	expectedAmountMinor	expectedDirection	expectedPartyKey	expectedStatus
+# Synthetic samples in the shape of real notifications. Add every parsing bug found in use here, before fixing it (§11.1).
+# Balance + amount + phone in one notification
+com.example.bankily	Bankily	تم دفع 2500 MRU إلى 22000000. رصيدك الحالي 15 300 MRU	250000	OUT	tel:22000000	PARSED
+# Separate fee, balance at the end, French
+com.example.masrvi	Masrvi	Vous avez envoyé 10 000 MRU vers 36123456. Frais: 50 MRU. Nouveau solde: 4 500 MRU	1000000	OUT	tel:36123456	PARSED
+# Arabic-Indic digits and Arabic thousands separator
+com.example.bankily	Bankily	تم استلام ٥٬٠٠٠ أوقية من 44556677	500000	IN	tel:44556677	PARSED
+# Dot as thousands separator, merchant name
+com.example.sedad	Sedad	Paiement de 1.250 MRU à BOUTIQUE AHMED	125000	OUT	name:boutique ahmed	PARSED
+# Space as thousands separator, phone with country code
+com.example.bankily	Bankily	Retrait de 20 000 MRU. Agent +222 46112233	2000000	OUT	tel:46112233	PARSED
+# Failed payment
+com.example.bankily	Bankily	فشلت عملية الدفع بقيمة 3000 MRU	-	-	-	NOT_TRANSACTION
+# Verification code
+com.example.masrvi	Masrvi	Votre code de vérification est 482913	-	-	-	NOT_TRANSACTION
+# Received, French, name
+com.example.masrvi	Masrvi	Vous avez reçu 5 000 MRU de la part de SIDI MOHAMED.	500000	IN	name:sidi mohamed	PARSED
+# Mixed Arabic and French
+com.example.bankily	Bankily	Paiement réussi: تم دفع 700 UM لـ Mattel	70000	OUT	name:mattel	PARSED
+# Decimal part
+com.example.click	Click	Achat de 2500,50 MRU	250050	OUT	-	PARSED
+# Balance only: not a payment
+com.example.bankily	Bankily	Votre solde est de 12 000 MRU	-	-	-	NOT_TRANSACTION
+# Old ouguiya is divided by 10
+com.example.bankily	Bankily	تم دفع 25000 MRO	250000	OUT	-	PARSED
+# Date and time must not be read as the amount
+com.example.sedad	Sedad	Paiement 12/11/2026 14:35 montant 900 MRU	90000	OUT	-	PARSED
+# Transaction reference must not be read as the amount
+com.example.masrvi	Masrvi	Transfert vers 33445566 de 1 200 MRU. Ref 2026120912345	120000	OUT	tel:33445566	PARSED
+# The balance must never be read as the amount, however far its label is
+mr.bpm.digitalbanking.consumer	Bankily	Paiement 2 500 MRU effectué. Votre nouveau solde est maintenant de 4 500 MRU	250000	OUT	-	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع 2500 أوقية. رصيدك الجديد بعد العملية: 15300 أوقية	250000	OUT	-	PARSED
+mr.digi.sedad	Sedad	رصيد حسابك 22000000 هو 4500 أوقية. تم دفع 200 أوقية	20000	OUT	-	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Paiement de 300 MRU à SNDE. Nouveau solde:\n8 200 MRU	30000	OUT	name:snde	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Votre solde a été débité de 500 MRU. Nouveau solde: 1 000 MRU	50000	OUT	-	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	15 300 MRU est votre nouveau solde après le paiement de 200 MRU	20000	OUT	-	PARSED
+# Phone credit is not the account balance
+mr.bpm.digitalbanking.consumer	Bankily	تم شراء رصيد 200 أوقية للرقم 36001122	20000	OUT	tel:36001122	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Achat de crédit téléphonique 100 MRU effectué	10000	OUT	-	PARSED
+# Words between the verb and "to"
+mr.bpm.digitalbanking.consumer	Bankily	تم تحويل 5000 أوقية إلى 22334455	500000	OUT	tel:22334455	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Transfert de 1 200 MRU vers 33445566 effectué	120000	OUT	tel:33445566	PARSED
+# Money that comes in, said with words that usually mean money out
+com.tagpay.mwallet.masrvi	Masrvi	SIDI MOHAMED vous a envoyé 5 000 MRU	500000	IN	name:sidi mohamed	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم تحويل 700 أوقية إلى حسابك من 44556677	70000	IN	tel:44556677	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم استلام دفعة بقيمة 900 أوقية من أحمد سالم	90000	IN	name:احمد سالم	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Paiement reçu: 450 MRU de la part de BOUTIQUE NOUR	45000	IN	name:boutique nour	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Votre compte a été crédité de 3 000 MRU	300000	IN	-	PARSED
+# Deducted from the account
+mr.bpm.digitalbanking.consumer	Bankily	تم خصم 300 أوقية من حسابك	30000	OUT	-	PARSED
+# Fees: without fees, fees that are the payment, fees after the number
+com.tagpay.mwallet.masrvi	Masrvi	Transfert sans frais de 900 MRU vers 33445566	90000	OUT	tel:33445566	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع رسوم الكهرباء بقيمة 3000 أوقية	300000	OUT	-	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع رسوم الدراسة 5000 أوقية	500000	OUT	-	PARSED
+# A merchant code is not a verification code
+mr.bpm.digitalbanking.consumer	Bankily	Paiement de 1 200 MRU au marchand BOUTIQUE NOUR, code marchand 4521	120000	OUT	name:boutique nour	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Vous avez envoyé 500 MRU à SIDI. Ne communiquez jamais votre code secret.	50000	OUT	name:sidi	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	482913 est votre code pour confirmer le paiement de 2 500 MRU à BOUTIQUE NOUR	-	-	-	NOT_TRANSACTION
+mr.bpm.digitalbanking.consumer	Bankily	رمز التأكيد 5521 لتحويل 500 أوقية إلى 22334455	-	-	-	NOT_TRANSACTION
+# Numbers that are not money
+com.tagpay.mwallet.masrvi	Masrvi	Paiement de 700 MRU ref 88213, le 12/11 à 14h35	70000	OUT	-	PARSED
+net.moovmoney.moovmoney	Moov Money	Vous avez envoye 100.00 MRU a 45454545 SIDI AHMED le 2026-12-01 12:00:00. Frais: 1.00 MRU. Votre solde est de 1,250.00 MRU. ID: CLK5A1B2C3	10000	OUT	tel:45454545	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع 250 أوقية إلى 22 33 44 55 بتاريخ 2026/12/09	25000	OUT	tel:22334455	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	بمبلغ 1500 تم الدفع إلى 22****45	150000	OUT	tel:22****45	PARSED
+# Invisible direction marks and narrow spaces around the amount
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع ‪2 500‬ ‏MRU إلى ⁦22000000⁩	250000	OUT	tel:22000000	PARSED
+# English
+com.tagpay.mwallet.masrvi	Masrvi	You have received 1,000 MRU from SIDI MOHAMED. New balance: 9,300 MRU	100000	IN	name:sidi mohamed	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Your payment of 650 MRU to BOUTIQUE NOUR was successful	65000	OUT	name:boutique nour	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	You sent 75.50 MRU to 33445566. Fee: 1 MRU	7550	OUT	tel:33445566	PARSED
+# Old ouguiya in words, and an unrelated "old" later in the text
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع 25000 أوقية قديمة	250000	OUT	-	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع 2500 أوقية. النسخة القديمة من التطبيق ستتوقف	250000	OUT	-	PARSED
+# Ads, chatter and waiting or failed payments are not payments
+mr.bpm.digitalbanking.consumer	Bankily	لديك 3 رسائل جديدة	-	-	-	NOT_TRANSACTION
+com.tagpay.mwallet.masrvi	Masrvi	Profitez de 20% de réduction ce mois	-	-	-	NOT_TRANSACTION
+com.google.android.apps.messaging	Chinguitel	عرض خاص: 5G ابتداء من 2000 أوقية فقط	-	-	-	NOT_TRANSACTION
+mr.bpm.digitalbanking.consumer	Bankily	Gagnez 500 MRU en invitant vos amis	-	-	-	NOT_TRANSACTION
+com.tagpay.mwallet.masrvi	Masrvi	Payez vos factures avec Masrvi et gagnez un cadeau de 1 000 MRU	-	-	-	NOT_TRANSACTION
+net.moovmoney.moovmoney	Moov Money	Vous avez reçu une demande de paiement de 500 MRU de SIDI	-	-	-	NOT_TRANSACTION
+mr.bpm.digitalbanking.consumer	Bankily	عملية الدفع بقيمة 300 أوقية قيد المعالجة	-	-	-	NOT_TRANSACTION
+com.tagpay.mwallet.masrvi	Masrvi	Payment of 500 MRU failed	-	-	-	NOT_TRANSACTION
+mr.digi.sedad	Sedad	Facture SOMELEC: 3 000 MRU à payer avant le 30/12	-	-	-	NOT_TRANSACTION
+# A bonus that did arrive is income
+mr.bpm.digitalbanking.consumer	Bankily	Vous avez reçu un bonus de 50 MRU	5000	IN	-	PARSED
+# Unknown wording with a sum of money is asked about, not lost
+mr.digi.sedad	Sedad	BOUTIQUE NOUR 350 MRU	35000	UNKNOWN	-	PARSED
+# More shapes of the same messages
+com.tagpay.mwallet.masrvi	Masrvi	Paiement de 500MRU, merci	50000	OUT	-	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Vous avez reçu 2 000 MRU de 22334455. Motif: cadeau	200000	IN	tel:22334455	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Recharge de 100 MRU effectuée pour le 36001122	10000	OUT	tel:36001122	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم شحن الهاتف 36001122 بمبلغ 100 أوقية	10000	OUT	tel:36001122	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Cher client, votre transfert de 3 000 MRU vers le compte 44556677 a été effectué avec succès. Solde disponible: 12 000 MRU	300000	OUT	tel:44556677	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم إرسال 1000 أوقية إلى محمد الأمين (22334455) بنجاح	100000	OUT	tel:22334455	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Vous avez reçu un paiement de 1 500 MRU de AICHA MINT	150000	IN	name:aicha mint	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	You received a payment of MRU 1,500.00 from Ali.	150000	IN	name:ali	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Crédit de 5000 MRU sur votre compte. Nouveau solde 8000 MRU	500000	IN	-	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Débit de 5000 MRU sur votre compte	500000	OUT	-	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Dépôt de 10 000 MRU effectué à l'agence	1000000	IN	-	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Retrait de 2 000 MRU chez l'agent 33221100	200000	OUT	tel:33221100	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم سحب مبلغ 2000 أوقية من حسابك لدى الوكيل 33221100	200000	OUT	tel:33221100	PARSED
+com.tagpay.mwallet.masrvi	Masrvi	Votre facture SNDE de 1 250 MRU a été payée	125000	OUT	-	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	تم دفع فاتورة الكهرباء 3500 أوقية. رقم العداد 1234567	350000	OUT	-	PARSED
+mr.bpm.digitalbanking.consumer	Bankily	اشتريت من متجر النور بمبلغ 500 أوقية	50000	OUT	name:متجر النور	PARSED
+# A balance alone is not a payment
+com.tagpay.mwallet.masrvi	Masrvi	Votre solde est de 15 300 MRU	-	-	-	NOT_TRANSACTION
+mr.bpm.digitalbanking.consumer	Bankily	رصيدك الحالي 15300 أوقية	-	-	-	NOT_TRANSACTION
+com.tagpay.mwallet.masrvi	Masrvi	Taux du jour: 1 EUR = 43,50 MRU	-	-	-	NOT_TRANSACTION
